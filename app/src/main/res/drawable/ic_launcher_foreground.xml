@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer bold droplet silhouette centered inside the 66dp safe zone -->
+    <path
+        android:fillColor="#3CE6A0"
+        android:pathData="M54,26C54,26 32,50.5 32,64C32,76.15 41.85,84 54,84C66.15,84 76,76.15 76,64C76,50.5 54,26 54,26Z" />
+    <!-- Inner flowing wave cutout representing hydration + protein -->
+    <path
+        android:fillColor="#0B1922"
+        android:pathData="M36.5,63C40.5,58 46.5,58 54,63C61.5,68 67.5,67 71.5,62.5C71.8,63 72,63.5 72,64C72,73.94 63.94,80 54,80C44.06,80 36,73.94 36,64C36,63.65 36.2,63.3 36.5,63Z" />
+    <!-- Crisp cyan secondary lower wave -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M38.2,68C43.2,64 48.5,65 54,68C59.5,71 64.8,71 69.8,67.5C68.2,74.2 61.8,78.5 54,78.5C46.2,78.5 39.8,74.2 38.2,68Z" />
+    <!-- Subtle specular highlight dot -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M49,42.5C45.2,47.5 42.5,52.2 41.5,56.2C44.8,53.2 47.8,48.8 51.5,44.2C52.1,43.4 51.8,42.3 51,41.9C50.2,41.5 49.5,41.8 49,42.5Z" />
+</vector>
